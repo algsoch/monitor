@@ -1,0 +1,37 @@
+{
+  "storage": {
+    "warning_threshold_gb": 50,
+    "critical_threshold_gb": 20,
+    "sudden_drop_threshold_gb": 10,
+    "scan_interval_minutes": 15
+  },
+  "auto_cleanup": {
+    "enabled": true,
+    "safe_paths": [
+      "~/Library/Caches",
+      "~/Library/Logs",
+      "/private/var/folders",
+      "~/.npm/_cacache",
+      "~/.cache",
+      "~/Library/Developer/Xcode/DerivedData"
+    ],
+    "min_age_days": 30,
+    "exclude_patterns": [
+      "*.app",
+      "*.pkg",
+      "node_modules",
+      ".git",
+      ".venv",
+      "venv"
+    ]
+  },
+  "manual_approval_paths": [
+    "~/Downloads",
+    "~/Desktop",
+    "~/Documents"
+  ],
+  "notifications": {
+    "enabled": true,
+    "sound": true
+  }
+}
